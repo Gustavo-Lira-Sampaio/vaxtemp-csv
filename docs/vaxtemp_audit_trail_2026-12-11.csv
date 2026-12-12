@@ -1,0 +1,13 @@
+﻿DataHora;Usuario;Acao;Alvo;ValorAnterior;NovoValor;Motivo
+"-";"admin";"ENCERRAMENTO_DESVIO";"DEV-0001";"Status: ABERTO";"Status: ENCERRADO | CAPA: Plano CAPA (mínimo de 10 caracteres, ex.: Reforçar o procedimento operacional e testar o alarme sonoro de porta).";"Causa raiz: Investigação de Causa Raiz (mínimo de 10 caracteres, ex.: Porta da câmara mantida aberta durante a reposição de lotes)."
+"-";"admin";"ASSINATURA_ELETRONICA_VALIDADA";"Assinatura Eletrônica";"-";"Aprovação de CAPA e encerramento do desvio DEV-0001";"Reautenticação conforme FDA 21 CFR Part 11"
+"-";"admin";"ABERTURA_DESVIO_AUTO";"DEV-0001 (Câmara Fria 01 - Vacinas)";"-";"Temp: 9.8°C | Status: ABERTO";"Excursão automática vinculada ao registro TEMP-0002 (URS-08)"
+"-";"admin";"REGISTRO_EXCURSAO";"TEMP-0002 (Câmara Fria 01 - Vacinas)";"-";"9.8°C (EXCURSAO)";"Leitura de rotina registrada"
+"-";"admin";"CORRECAO_TEMPERATURA";"TEMP-0001 (Câmara Fria 01 - Vacinas)";"5.2°C";"5.5°C (CONFORME)";"é preciso almentar para testes"
+"-";"admin";"ASSINATURA_ELETRONICA_VALIDADA";"Assinatura Eletrônica";"-";"Correção de temperatura no registro TEMP-0001";"Reautenticação conforme FDA 21 CFR Part 11"
+"-";"admin";"FALHA_ASSINATURA_ELETRONICA";"Assinatura Eletrônica";"-";"-";"Senha inválida durante tentativa de assinatura crítica (URS-07)"
+"-";"admin";"REGISTRO_TEMPERATURA";"TEMP-0001 (Câmara Fria 01 - Vacinas)";"-";"5.2°C (CONFORME)";"Leitura de rotina registrada"
+"-";"admin";"LOGIN_SUCESSO";"Sessão";"-";"Perfil: ADMIN";"Autenticação concluída com sucesso"
+"-";"operador";"BLOQUEIO_CONTA";"Controle de Acesso";"Ativa";"Bloqueada (2 min)";"3 tentativas consecutivas de senha incorreta (URS-02)"
+"-";"operador";"FALHA_LOGIN";"Controle de Acesso";"-";"-";"Senha incorreta (restam 1 tentativa(s))"
+"-";"operador";"FALHA_LOGIN";"Controle de Acesso";"-";"-";"Senha incorreta (restam 2 tentativa(s))"
